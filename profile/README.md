@@ -4,7 +4,7 @@
 
 Flutter ve Firebase ile mobil uygulamalar ve oyunlar geliştiren bir arkadaş ekibi.
 
-[Gizlilik politikaları](https://github.com/AM0-Devs/app-policies)
+[Web sitesi](https://am0-devs.github.io) · [Gizlilik politikaları](https://github.com/AM0-Devs/app-policies)
 
 </div>
 
@@ -14,25 +14,23 @@ Flutter ve Firebase ile mobil uygulamalar ve oyunlar geliştiren bir arkadaş ek
   <tr>
     <td align="center" width="150">
       <a href="https://github.com/Ahmet-Asan"><img src="https://github.com/Ahmet-Asan.png?size=120" width="90" alt="Ahmet Asan"><br><b>Ahmet Asan</b></a><br>
-      <sub>Kurucu</sub><br>
-      <a href="https://www.linkedin.com/in/ahmet-asan-a792bb387"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+      <sub>Kurucu & CEO</sub>
     </td>
     <td align="center" width="150">
       <a href="https://github.com/egehankara"><img src="https://github.com/egehankara.png?size=120" width="90" alt="Egehan Kara"><br><b>Egehan Kara</b></a><br>
-      <sub>Geliştirici</sub><br>
-      <a href="https://www.linkedin.com/in/egehan-kara-b3a549290/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+      <sub>Geliştirici & Co-COO</sub>
     </td>
     <td align="center" width="150">
       <a href="https://github.com/MehmetAkifUgur"><img src="https://github.com/MehmetAkifUgur.png?size=120" width="90" alt="Mehmet Akif Uğur"><br><b>Mehmet Akif Uğur</b></a><br>
-      <sub>Geliştirici</sub>
+      <sub>Geliştirici & Deputy CEO</sub>
     </td>
     <td align="center" width="150">
       <a href="https://github.com/Omerkyy"><img src="https://github.com/Omerkyy.png?size=120" width="90" alt="Ömer Faruk Kaya"><br><b>Ömer Faruk Kaya</b></a><br>
-      <sub>Geliştirici</sub>
+      <sub>Geliştirici & Co-COO</sub>
     </td>
     <td align="center" width="150">
       <a href="https://github.com/Youzwf"><img src="https://github.com/Youzwf.png?size=120" width="90" alt="Youzwf"><br><b>Youzwf</b></a><br>
-      <sub>Geliştirici</sub>
+      <sub>Geliştirici & CTO</sub>
     </td>
   </tr>
 </table>
