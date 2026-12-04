@@ -42,7 +42,7 @@ Mobil uygulamalar ve oyunlar geliştiren bir ekibiz.
 
 OkulNet ile okul süreçlerini, ResVasyon ile rezervasyonları, Sprout ile alışkanlık takibini destekleyen uygulamalar geliştiriyoruz. TiltMatch uygulamaları ve Blok Bulmaca da kataloğumuzda yer alıyor.
 
-[Tüm projeleri ve mağaza bağlantılarını gör](https://am0-devs.github.io/app-policies/projeler/)
+[Google Play’deki uygulamalar](https://am0-devs.github.io/app-policies/projeler/#published) · [Geliştirmedeki projeler](https://am0-devs.github.io/app-policies/projeler/#development)
 
 ## Kullandıklarımız
 
