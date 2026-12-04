@@ -4,7 +4,7 @@
 
 Mobil uygulamalar ve oyunlar geliştiren bir ekibiz.
 
-[Web sitesi](https://am0-devs.github.io/) · [Projeler](https://am0-devs.github.io/app-policies/projeler/) · [Uygulama belgeleri](https://am0-devs.github.io/app-policies/belgeler/) · [English](https://am0-devs.github.io/app-policies/en/)
+[Web sitesi](https://am0-devs.github.io/) · [Projeler](https://am0-devs.github.io/app-policies/projeler/) · [Uygulama belgeleri](https://am0-devs.github.io/app-policies/belgeler/) · [English](https://am0-devs.github.io/app-policies/en/) · [Deutsch](https://am0-devs.github.io/app-policies/de/)
 
 </div>
 
@@ -53,4 +53,4 @@ OkulNet ile okul süreçlerini, ResVasyon ile rezervasyonları, Sprout ile alı�
 
 ## İletişim
 
-[İletişim sayfası](https://am0-devs.github.io/app-policies/iletisim/) · [am0.d3vs.info@gmail.com](mailto:am0.d3vs.info@gmail.com)
+[İletişim sayfası](https://am0-devs.github.io/app-policies/iletisim/) · `am0.d3vs.info@gmail.com`
