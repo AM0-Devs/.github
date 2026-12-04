@@ -1,5 +1,9 @@
 # AM0 Devs katkı ve yayın kuralları
 
+## Testleri yerelde çalıştırma
+
+Değişikliği göndermeden önce ilgili deponun README dosyasındaki analiz ve test komutlarını kendi bilgisayarınızda çalıştırın. Flutter depolarında, proje talimatları ek adım gerektirmiyorsa `flutter analyze` ve `flutter test` kullanın. Politika deposunun kayıtlarını `node scripts/policy-approval.mjs validate` ile kontrol edin. Pull request açıklamasına çalıştırdığınız komutları ve sonuçlarını yazın.
+
 ## Uygulama yayınlarında politika onayı
 
 Bir uygulamayı mağazada yayımlamadan, mevcut sürümünü güncellemeden veya kullanıcıya gösterilen politika belgesini değiştirmeden önce ilgili belgeleri [app-policies deposunda](https://github.com/AM0-Devs/app-policies) incelemeye açın.
