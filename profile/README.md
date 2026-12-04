@@ -50,7 +50,7 @@ Mobil uygulamalar ve oyunlar geliştiren bir ekibiz.
 | [TiltMatch Tournament](https://play.google.com/store/apps/details?id=com.am0.tiltmatch.tournament) | Turnuvalar ve organize etkinlikler için TiltMatch sürümü. |
 | [OkulNet](https://play.google.com/store/apps/details?id=com.am0.okulnet) | Okul duyuruları, ders programı, yoklama ve veli randevuları. |
 
-[ResVasyon, Sprout, Optik, Tarayıcı ve Blok Bulmaca’yı inceleyin.](https://am0-devs.github.io/app-policies/projeler/#development)
+[ResVasyon, Sprout ve Blok Bulmaca’yı inceleyin.](https://am0-devs.github.io/app-policies/projeler/#development)
 
 ## İletişim
 
