@@ -2,20 +2,23 @@
 
 # AM0 Devs
 
-Flutter ve Firebase ile mobil uygulamalar ve oyunlar geliştiren bir arkadaş ekibi.
+Mobil uygulamalar ve oyunlar geliştiren bir ekibiz.
 
-[Web sitesi](https://am0-devs.github.io) · [Gizlilik politikaları](https://github.com/AM0-Devs/app-policies)
+[Web sitesi](https://am0-devs.github.io/) · [Projeler](https://am0-devs.github.io/app-policies/projeler/) · [Uygulama belgeleri](https://am0-devs.github.io/app-policies/belgeler/) · [English](https://am0-devs.github.io/app-policies/en/)
 
 </div>
 
 ## Ekip
 
+[Ekip profilleri](https://am0-devs.github.io/app-policies/ekip/)
+
+<p align="center">
+  <a href="https://github.com/Ahmet-Asan"><img src="https://github.com/Ahmet-Asan.png?size=144" width="104" alt="Ahmet Asan"><br><strong>Ahmet Asan</strong></a><br>
+  Kurucu ve CEO
+</p>
+
 <table>
   <tr>
-    <td align="center" width="150">
-      <a href="https://github.com/Ahmet-Asan"><img src="https://github.com/Ahmet-Asan.png?size=120" width="90" alt="Ahmet Asan"><br><b>Ahmet Asan</b></a><br>
-      <sub>Kurucu & CEO</sub>
-    </td>
     <td align="center" width="150">
       <a href="https://github.com/egehankara"><img src="https://github.com/egehankara.png?size=120" width="90" alt="Egehan Kara"><br><b>Egehan Kara</b></a><br>
       <sub>Geliştirici & Co-COO</sub>
@@ -37,12 +40,9 @@ Flutter ve Firebase ile mobil uygulamalar ve oyunlar geliştiren bir arkadaş ek
 
 ## Projeler
 
-| | Proje | Ne yapıyor |
-|---|---|---|
-| 🏫 | **OkulNet** | Okul uygulaması: duyurular, ders programı, yoklama, veli randevuları; öğrenci, öğretmen, veli ve yönetici için ayrı ekranlar. |
-| 📝 | **Optik / Tarayıcı** | Optik formları telefon kamerasıyla okuyup puanlayan uygulamalar. |
-| 🌱 | **Sprout** | Alışkanlık takip uygulaması. |
-| 🎯 | **TiltMatch** | — |
+OkulNet ile okul süreçlerini, ResVasyon ile rezervasyonları, Sprout ile alışkanlık takibini destekleyen uygulamalar geliştiriyoruz. TiltMatch uygulamaları ve Blok Bulmaca da kataloğumuzda yer alıyor.
+
+[Tüm projeleri ve mağaza bağlantılarını gör](https://am0-devs.github.io/app-policies/projeler/)
 
 ## Kullandıklarımız
 
@@ -50,3 +50,7 @@ Flutter ve Firebase ile mobil uygulamalar ve oyunlar geliştiren bir arkadaş ek
 ![Dart](https://img.shields.io/badge/Dart-0175C2?logo=dart&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=black)
 ![Android](https://img.shields.io/badge/Android-3DDC84?logo=android&logoColor=white)
+
+## İletişim
+
+[İletişim sayfası](https://am0-devs.github.io/app-policies/iletisim/) · [am0.d3vs.info@gmail.com](mailto:am0.d3vs.info@gmail.com)
